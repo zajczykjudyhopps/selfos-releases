@@ -38,10 +38,10 @@
           "platform": "darwin",
           "arch": "arm64",
           "type": "dmg",
-          "file": "assets/Self-Chat-0.10.0-macOS-arm64.dmg",
+          "file": "assets/Self-Chat-0.10.0-macOS-arm64-fixed.dmg",
           "size": 264951808,
-          "sha256": "0cc6b37b683026e50cbef0c5d2f714ac73ab81ee595e871fd8fe66848f3cee2b",
-          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-chat-v0.10.0/Self-Chat-0.10.0-macOS-arm64.dmg"
+          "sha256": "9ab6417c16978822ca6a2919dbf7faad4b4f3f1bada0076647feda4c77f526de",
+          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-chat-v0.10.0/Self-Chat-0.10.0-macOS-arm64-fixed.dmg"
         },
         {
           "platform": "win32",
