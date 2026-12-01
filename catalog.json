@@ -32,28 +32,28 @@
       "id": "self-chat",
       "name": "Self Chat",
       "installName": "Self Chat",
-      "version": "0.7.0",
+      "version": "0.10.0",
       "packages": [
         {
           "platform": "darwin",
           "arch": "arm64",
           "type": "dmg",
-          "file": "assets/Self-Chat-0.7.0-macOS-arm64.dmg",
-          "size": 130250834,
-          "sha256": "92ec5fb9c93c8112ef8abc099ae56b998cbb0f6ffd207d35840048e52c4dc7d7",
-          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-chat-v0.7.0/Self-Chat-0.7.0-macOS-arm64.dmg"
+          "file": "assets/Self-Chat-0.10.0-macOS-arm64.dmg",
+          "size": 264951808,
+          "sha256": "0cc6b37b683026e50cbef0c5d2f714ac73ab81ee595e871fd8fe66848f3cee2b",
+          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-chat-v0.10.0/Self-Chat-0.10.0-macOS-arm64.dmg"
         },
         {
           "platform": "win32",
           "arch": "x64",
           "type": "nsis",
-          "file": "assets/Self-Chat-Setup-0.7.0-Windows-x64.exe",
-          "size": 121169061,
-          "sha256": "127127efcf9637ea995dd8b8dfd67574d65cf944631fc479954e3021bb3cdd67",
-          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-chat-v0.7.0/Self-Chat-Setup-0.7.0-Windows-x64.exe"
+          "file": "assets/Self-Chat-Setup-0.10.0-Windows-x64.exe",
+          "size": 121262377,
+          "sha256": "7e38cee2c754e6b57eccb04384067afd14307a82a4c960e1f56093bd33e4a704",
+          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-chat-v0.10.0/Self-Chat-Setup-0.10.0-Windows-x64.exe"
         }
       ],
-      "description": "Prywatne rozmowy, kategorie i kanały workspace oraz podglądy multimediów."
+      "description": "Wiadomości na żywo, statusy, wzmianki, formatowanie i załączniki bez tekstu."
     }
   ]
 }
