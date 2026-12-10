@@ -1,26 +1,26 @@
 {
   "id": "self-hub",
-  "name": "Self Hub",
+  "name": "SELF HUB",
   "installName": "SELFOS HUB",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "packages": [
     {
       "platform": "darwin",
       "arch": "arm64",
       "type": "dmg",
-      "file": "assets/SELFOS-HUB-0.9.0-macOS-arm64.dmg",
-      "size": 130463013,
-      "sha256": "319d8849fdd3626110f5d55222f61181271412186f1e9f0d632a20d791e218fa",
-      "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-ecosystem-2026-11-18/SELFOS-HUB-0.9.0-macOS-arm64.dmg"
+      "file": "assets/SELF-Hub-0.10.0-macOS-arm64.dmg",
+      "size": 128052031,
+      "sha256": "bc34e9f51bbe656a1b8b819d91a094e6349fc0037d5a09b4639ebd2003efc91c",
+      "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10/SELF-Hub-0.10.0-macOS-arm64.dmg"
     },
     {
       "platform": "win32",
       "arch": "x64",
       "type": "nsis",
-      "file": "assets/Self-Hub-Setup-0.9.0-Windows-x64.exe",
-      "size": 121149393,
-      "sha256": "7ed6838e75c7f0d1c4d4a72edc3ff925c9998725f28784a2d7f0496819318d31",
-      "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-ecosystem-2026-11-18/Self-Hub-Setup-0.9.0-Windows-x64.exe"
+      "file": "assets/SELF-Hub-0.10.0-Windows-x64.exe",
+      "size": 115695895,
+      "sha256": "a202680d63622c96e0fbde150958ba54300211254b1c855496a87a35ebfb9aae",
+      "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10/SELF-Hub-0.10.0-Windows-x64.exe"
     }
   ]
 }
