@@ -3,57 +3,55 @@
   "apps": [
     {
       "id": "self-flow",
-      "name": "Self Flow",
-      "installName": "SELF OS",
-      "version": "5.1.0",
+      "name": "SELF Flow",
+      "installName": "SELF Flow",
+      "version": "5.2.0",
       "packages": [
         {
           "platform": "darwin",
           "arch": "arm64",
           "type": "dmg",
-          "file": "assets/SELF-OS-5.1.0-macOS-arm64.dmg",
-          "size": 120143281,
-          "sha256": "c448926297fcef1f9f2dd3ba1f55ea64d155eaa35d2473f98240ebb9d9451bdf",
-          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-ecosystem-2026-11-18/SELF-OS-5.1.0-macOS-arm64.dmg"
+          "file": "assets/SELF-Flow-5.2.0-macOS-arm64.dmg",
+          "size": 128710334,
+          "sha256": "d1d8c40df019a40daf5582b96f515b7769a86a98c4457e8bcc585316a5b486ba",
+          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10/SELF-Flow-5.2.0-macOS-arm64.dmg"
         },
         {
           "platform": "win32",
           "arch": "x64",
           "type": "nsis",
-          "file": "assets/SELF-OS-Setup-5.1.0.exe",
-          "size": 121533774,
-          "sha256": "cca02f3198976504682b2fd6306ac8b005bf8b7b249e2508732e042746c1974b",
-          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-ecosystem-2026-11-18/SELF-OS-Setup-5.1.0.exe"
+          "file": "assets/SELF-Flow-5.2.0-Windows-x64.exe",
+          "size": 116155867,
+          "sha256": "de07b6d7169d741461029942b207fe5ff632699908eeda55f6a794f1161f3466",
+          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10/SELF-Flow-5.2.0-Windows-x64.exe"
         }
-      ],
-      "description": "Twoje zadania, projekty i rozwój."
+      ]
     },
     {
       "id": "self-chat",
-      "name": "Self Chat",
+      "name": "SELF Chat",
       "installName": "Self Chat",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "packages": [
         {
           "platform": "darwin",
           "arch": "arm64",
           "type": "dmg",
-          "file": "assets/Self-Chat-0.10.0-macOS-arm64-fixed.dmg",
-          "size": 264951808,
-          "sha256": "9ab6417c16978822ca6a2919dbf7faad4b4f3f1bada0076647feda4c77f526de",
-          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-chat-v0.10.0/Self-Chat-0.10.0-macOS-arm64-fixed.dmg"
+          "file": "assets/Self-Chat-0.11.0-macOS-arm64.dmg",
+          "size": 128095704,
+          "sha256": "853086f05f0c821a0621d9a117a98d9996a2e86237218d0c30a9c1f1f3e5dcca",
+          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10/Self-Chat-0.11.0-macOS-arm64.dmg"
         },
         {
           "platform": "win32",
           "arch": "x64",
           "type": "nsis",
-          "file": "assets/Self-Chat-Setup-0.10.0-Windows-x64.exe",
-          "size": 121262377,
-          "sha256": "7e38cee2c754e6b57eccb04384067afd14307a82a4c960e1f56093bd33e4a704",
-          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-chat-v0.10.0/Self-Chat-Setup-0.10.0-Windows-x64.exe"
+          "file": "assets/Self-Chat-0.11.0-Windows-x64.exe",
+          "size": 115752545,
+          "sha256": "203163f422dd5d4083f4c9b6d5e32ae9fc620f6d5b9092ea27c3c140f2e15107",
+          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10/Self-Chat-0.11.0-Windows-x64.exe"
         }
-      ],
-      "description": "Wiadomości na żywo, statusy, wzmianki, formatowanie i załączniki bez tekstu."
+      ]
     }
   ]
 }
