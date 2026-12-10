@@ -12,9 +12,9 @@
           "arch": "arm64",
           "type": "dmg",
           "file": "assets/SELF-Flow-5.2.0-macOS-arm64.dmg",
-          "size": 128710334,
-          "sha256": "d1d8c40df019a40daf5582b96f515b7769a86a98c4457e8bcc585316a5b486ba",
-          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10/SELF-Flow-5.2.0-macOS-arm64.dmg"
+          "size": 128710656,
+          "sha256": "653abf8fa1597010453b582089cb23247a745843b0ba2abc0828d7f28d30f67c",
+          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10-r2/SELF-Flow-5.2.0-macOS-arm64.dmg"
         },
         {
           "platform": "win32",
@@ -23,7 +23,7 @@
           "file": "assets/SELF-Flow-5.2.0-Windows-x64.exe",
           "size": 116155867,
           "sha256": "de07b6d7169d741461029942b207fe5ff632699908eeda55f6a794f1161f3466",
-          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10/SELF-Flow-5.2.0-Windows-x64.exe"
+          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10-r2/SELF-Flow-5.2.0-Windows-x64.exe"
         }
       ]
     },
@@ -38,9 +38,9 @@
           "arch": "arm64",
           "type": "dmg",
           "file": "assets/Self-Chat-0.11.0-macOS-arm64.dmg",
-          "size": 128095704,
-          "sha256": "853086f05f0c821a0621d9a117a98d9996a2e86237218d0c30a9c1f1f3e5dcca",
-          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10/Self-Chat-0.11.0-macOS-arm64.dmg"
+          "size": 128095892,
+          "sha256": "0fff4c303974abf3f9fe1019aeb078cbefd4f847e05a9e72564366b656093b3a",
+          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10-r2/Self-Chat-0.11.0-macOS-arm64.dmg"
         },
         {
           "platform": "win32",
@@ -49,7 +49,7 @@
           "file": "assets/Self-Chat-0.11.0-Windows-x64.exe",
           "size": 115752545,
           "sha256": "203163f422dd5d4083f4c9b6d5e32ae9fc620f6d5b9092ea27c3c140f2e15107",
-          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10/Self-Chat-0.11.0-Windows-x64.exe"
+          "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10-r2/Self-Chat-0.11.0-Windows-x64.exe"
         }
       ]
     }
