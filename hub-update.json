@@ -2,25 +2,25 @@
   "id": "self-hub",
   "name": "SELF HUB",
   "installName": "SELFOS HUB",
-  "version": "0.10.2",
+  "version": "0.10.3",
   "packages": [
     {
       "platform": "darwin",
       "arch": "arm64",
       "type": "dmg",
-      "file": "assets/SELF-Hub-0.10.2-macOS-arm64.dmg",
-      "size": 128026391,
-      "sha256": "8a5558baaed651f91d83620c1bd6eba8800091b799fc456ac84778e7c846f215",
-      "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10-r2/SELF-Hub-0.10.2-macOS-arm64.dmg"
+      "file": "assets/SELF-Hub-0.10.3-macOS-arm64.dmg",
+      "size": 128029158,
+      "sha256": "6df251fc1ee33a176e8928d05bebc50012c3ede912b7be2390a5d507996473be",
+      "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-hub-v0.10.3/SELF-Hub-0.10.3-macOS-arm64.dmg"
     },
     {
       "platform": "win32",
       "arch": "x64",
       "type": "nsis",
-      "file": "assets/SELF-Hub-0.10.2-Windows-x64.exe",
-      "size": 115727328,
-      "sha256": "53564e24bd0bdb9996695a50f274e09a96ef671d9ad6986caf8f67a0b8be2c8d",
-      "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-suite-2026-12-10-r2/SELF-Hub-0.10.2-Windows-x64.exe"
+      "file": "assets/SELF-Hub-0.10.3-Windows-x64.exe",
+      "size": 115685844,
+      "sha256": "f52ef52675c82dee9d38da959ba5b93371c310bd8840ec9a50ec4c58b9d3ea37",
+      "url": "https://github.com/zajczykjudyhopps/selfos-releases/releases/download/self-hub-v0.10.3/SELF-Hub-0.10.3-Windows-x64.exe"
     }
   ]
 }
